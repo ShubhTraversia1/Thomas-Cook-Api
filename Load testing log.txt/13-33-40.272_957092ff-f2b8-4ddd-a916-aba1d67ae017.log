@@ -1,0 +1,76 @@
+====================================================================================================
+service    : API-Gateway
+traceId    : 957092ff-f2b8-4ddd-a916-aba1d67ae017
+uniqueKey  : mvvPUhcT-NwoC-8QkM-YBqltub9N10L
+endpoint   : POST /api/flight/search
+request    : systemName=Astra2.0  travelType=INT  credentialType=LIVE  sectors=COK-CMB
+received   : 2026-10-15 13:33:40.272
+----------------------------------------------------------------------------------------------------
+time             t+ms  step+ms  event
+13:33:40.272        0        0  RECEIVED
+13:33:40.275        3        3  TOKEN_FETCHED
+13:33:40.324       52       49  CALL DONE /v1/fetchVendorDetails      49 ms  success 200  (sent 13:33:40.275)  http://apigateway.mz:7180/adminaggregator/aggregator/v1/fetchVendorDetails
+13:33:40.325       53        1  VENDOR_LIST_FETCHED            vendors=1AN,IX,QP,6E,9I,1A
+13:33:40.400      128       75  CALL DONE /v1/fetchTravelPolicyRules      61 ms  success 200  (sent 13:33:40.339)  http://apigateway.mz:7180/adminaggregator/aggregator/v1/fetchTravelPolicyRules
+13:33:40.400      128        0  POLICY_LIST_FETCHED            policies=0
+13:33:40.400      128        0  PROVIDER_CALL_START            vendor=1AN  supplierCode=Amadeus NDC  url=http://amadeusndcsoapnodeappservice:5002/api/flight/search
+13:33:40.400      128        0  PROVIDER_CALL_START            vendor=IX  supplierCode=Air India Express  url=http://navitairerestnodeappservice:5003/api/flight/search
+13:33:40.400      128        0  PROVIDER_CALL_START            vendor=QP  supplierCode=Akasa Air  url=http://navitairerestnodeappservice:5003/api/flight/search
+13:33:40.401      129        1  PROVIDER_CALL_START            vendor=6E  supplierCode=6E  url=http://navitairesoapnodeappservice:5001/api/flight/search
+13:33:40.401      129        0  PROVIDER_CALL_START            vendor=9I  supplierCode=Alliance Air  url=http://allianceairservice:5005/api/flight/search
+13:33:40.401      129        0  PROVIDER_CALL_START            vendor=1A  supplierCode=Amadeus  url=http://amadeussoapnodeappservice:5000/api/flight/search
+13:33:40.610      338      209  CALL DONE /flight/search           209 ms  success 200  (sent 13:33:40.401)  http://navitairerestnodeappservice:5003/api/flight/search
+13:33:40.610      338        0  PROVIDER_CALL_END              vendor=QP  success=true  httpStatus=200  itineraries=0
+13:33:40.644      372       34  CALL DONE /flight/search           243 ms  success 200  (sent 13:33:40.401)  http://navitairerestnodeappservice:5003/api/flight/search
+13:33:40.644      372        0  PROVIDER_CALL_END              vendor=IX  success=true  httpStatus=200  itineraries=0
+13:33:40.856      584      212  CALL DONE /flight/search           455 ms  success 200  (sent 13:33:40.401)  http://amadeussoapnodeappservice:5000/api/flight/search
+13:33:40.856      584        0  PROVIDER_CALL_END              vendor=1A  success=true  httpStatus=200  itineraries=1
+13:33:41.392     1120      536  CALL DONE /flight/search           991 ms  success 200  (sent 13:33:40.401)  http://navitairesoapnodeappservice:5001/api/flight/search
+13:33:41.392     1120        0  PROVIDER_CALL_END              vendor=6E  success=true  httpStatus=200  itineraries=80
+13:33:41.715     1443      323  CALL DONE /flight/search          1314 ms  success 200  (sent 13:33:40.401)  http://amadeusndcsoapnodeappservice:5002/api/flight/search
+13:33:41.715     1443        0  PROVIDER_CALL_END              vendor=1AN  success=true  httpStatus=200  itineraries=0
+13:33:47.292     7020     5577  CALL DONE /flight/search          6891 ms  success 200  (sent 13:33:40.401)  http://allianceairservice:5005/api/flight/search
+13:33:47.293     7021        1  PROVIDER_CALL_END              vendor=9I  success=true  httpStatus=200  itineraries=0
+13:33:47.293     7021        0  PROVIDER_RESPONSES_RECEIVED    providersCalled=6  providersSucceeded=6
+13:33:47.325     7053       32  CALL DONE /v1/fetchFareRules        32 ms  success 200  (sent 13:33:47.293)  http://apigateway.mz:7180/adminaggregator/aggregator/v1/fetchFareRules
+13:33:47.360     7088       35  CALL DONE /v1/fetchFareRules        35 ms  success 200  (sent 13:33:47.325)  http://apigateway.mz:7180/adminaggregator/aggregator/v1/fetchFareRules
+13:33:47.402     7130       42  CALL DONE /v1/fetchFareRules        42 ms  success 200  (sent 13:33:47.360)  http://apigateway.mz:7180/adminaggregator/aggregator/v1/fetchFareRules
+13:33:47.425     7153       23  CALL DONE /v1/fetchFareRules        22 ms  error 500  (sent 13:33:47.403)  http://apigateway.mz:7180/adminaggregator/aggregator/v1/fetchFareRules
+13:33:47.426     7154        1  AIR_PENALTIES_FETCHED          penalties=20
+13:33:47.427     7155        1  RESPONSES_MERGED
+13:33:47.432     7160        5  CALL DONE /flights:computeFlightEmissions";/?key=AIzaSyAL3t_Qz5DnUvqy-mq2Mek-kDLgkScc6yo       2 ms  error  (sent 13:33:47.430)  "https://travelimpactmodel.googleapis.com/v1/flights:computeFlightEmissions";/?key=AIzaSyAL3t_Qz5DnUvqy-mq2Mek-kDLgkScc6yo
+13:33:47.447     7175       15  RESPONSE_READY                 journeys=1  itineraries=81
+13:33:47.450     7178        3  RESPONDED http 200
+
+================================================================================
+                                 SEARCH SUMMARY                                 
+================================================================================
+
+  Metric                                                        Time
+  ------------------------------------------------------------------
+  Request received                                      13:33:40.272
+  Final response                                        13:33:47.450
+  ------------------------------------------------------------------
+  Total API time                                           7.178 sec
+  Downstream waiting                                       7.136 sec
+  API's own processing                                         42 ms
+  ------------------------------------------------------------------
+  Providers called                                                 6
+  Providers successful                                             6
+  Final itineraries                                               81
+
+================================================================================
+                           VENDOR-WISE RESPONSE TIME                            
+================================================================================
+
+  Vendor   Supplier               Response Time    Status    Itineraries
+  ------------------------------------------------------------------------
+  9I       Alliance Air               6.892 sec    OK   200            0
+  1AN      Amadeus NDC                1.315 sec    OK   200            0
+  6E       6E                            991 ms    OK   200           80
+  1A       Amadeus                       455 ms    OK   200            1
+  IX       Air India Express             244 ms    OK   200            0
+  QP       Akasa Air                     210 ms    OK   200            0
+  ------------------------------------------------------------------------
+
+================================================================================

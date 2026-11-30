@@ -1,0 +1,465 @@
+2026-11-03 09:22:28  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 09:22:28  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 09:22:28  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 09:22:28  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 09:22:28  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 09:22:28  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 09:22:28  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 09:22:28  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"1533", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 09:22:28  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 09:22:28  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 09:22:28  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 09:22:28  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"code":"1.ASsAztwWdKjlbEu_xYloMFbsFR3Nwod7__JJu8GwmZwby0joADYrAA.BQABBAIAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cwIAAAAAAGVDvZgFYOnSM_ib0tiA_4_U2PApLx2pWvTkWxsxDa0El0b_K-P8p2u6LU0l5H-hxH455xVhnWwrkmyqnF_yWn45BqbOvcODRhWkUWPdQaqJnzkWtZJfU9CvI9mEnpBhekBF1c1wwNA88pwSLYsCUWVDo6laEJEDVlH6Rf9Qw1vpMc1_SyMzqmGA09LIvYTLw7Il5FhBqAcXKk8YmoEnsR7TWBWVzV4zPvqQCA4nNO3uvuI_mh3ZPzCGl92sXaSDQ_9pOL7PNtQ7u4gQK9HZ1itQRh4u_PuArNQ4IQ1TNcyi9dwRMA10lB_NwKAXW-4Xar9QFLGVGM2IF41vHPW1vADDUgYz4HT8P0-DRi6NHD1AKZ_28bjplnwM4lqrxynQnjNkccW24YuE7cwK5uDcCB2OteZCNJVdOwmbCf8CdtK8uGC7LKdEO6xsGinB7zHulan7ZvC5IC_VYAw_Tdjbzm-KymlKHOI5esJY94Fdl2z-cAUWr3mkvwUyekbG7ho65zH7ZBdo4BRmRdAn4Bffdwioa47w7u3tY04fThPLod5MKt2waliBrIV2yoYs8wJ3zQMxjm6xY1KQDnvy29hwduXQcfFAS0BjeMi1yDx9X3e_of1Sy0ypv6NqeI2OtH8DE9jKEogiznaJUpLh1XpvDRn-DHej6K2R_XKGYd9mg4krDfL-n5L2kdq46GVPB_tV3Y-rdVpnMJbCjtjoM9uOudNbV-iBENNusAnvPDO7xN7KunlQ83KlcY8nWJKXBf_H0Atn3RuVzc9-aHTURrEnssKeD78pLr4zpY2wZvB2-GZA26kaq2FXkV6x4mG3nL6JWagx7jTfVx97xB_8mUsXdV53t8_cU9O8PXLAEdJxeCTmp_hW4ZAdxKYOAZcz6qH2eFmCcRSLCIv6wugw9s1MeWG1XFiaM7cZlAItsgJScqGAQvFWEYHHXeM5C5ZK8sV4NE75bFd6DjxovAonfRsX1GnaGe7IbPBvEsCjP3Zu7Oct6UsCar9Yc1YM8wRQobHQhDLc6Lt_lvMKDDi0aYWNd-l-Ww7nw9hLaDdudh-NNWIisW6VqFHGTon26Rh09CKl81LdVF7db8rJoWhkoVo0ZM1n8zH2IhKAImdy9kyukDzibSp9zZiYDqZpg_M9DaspS0toZLaQiJPZ83z3SCjYNC5hJ-4wWzv-JmWxfQjxjMB8zO5_PO9n3tlqvJthMcljWiRgWm8Gs947iY616zIEFcspU98bji7NXg3Ru9eAwnJDRjVzz5PBjAz01HIGeDmRQxggIYOIFISlEYsI7kMsdWBGzoA6fda2gszAkGNB-Gq7ZZ_8Yv4lZv_vW9u0PWNtyQNgEQYg1-inNxMnhVEP_GoVpRJOHYM","systemEntity":"tcil","moduleId":"portal"}
+2026-11-03 09:22:29  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 09:22:29  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"1533", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 09:22:29  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"message":"User fetched successfully.","data":{"name":null,"email":"Bhavani.Aiyer@thomascook.in","userName":"AiyerB"},"errorCode":null,"errorDetails":null}
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 09:27:15  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 09:27:15  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [entity:"TCIL", module:"Admin", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[entity:"TCIL", module:"Admin", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 09:27:15  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : https://login.microsoftonline.com/7416dcce-e5a8-4b6c-bfc5-89683056ec15/oauth2/v2.0/authorize?client_id=87c2cd1d-ff7b-49f2-bbc1-b0999c1bcb48&response_type=code&redirect_uri=https://travelone-services.thomascook.in/authenticationserver/api/ms/callback/admin/tcil&response_mode=query&scope=openid profile email User.Read
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 11:12:37  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 11:12:37  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 11:12:37  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : https://login.microsoftonline.com/7416dcce-e5a8-4b6c-bfc5-89683056ec15/oauth2/v2.0/authorize?client_id=87c2cd1d-ff7b-49f2-bbc1-b0999c1bcb48&response_type=code&redirect_uri=https://travelone-services.thomascook.in/authenticationserver/api/ms/callback/portal/tcil&response_mode=query&scope=openid profile email User.Read
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 11:12:38  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 11:12:38  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"1545", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"code":"1.ASsAztwWdKjlbEu_xYloMFbsFR3Nwod7__JJu8GwmZwby0gAAAArAA.BQABBAIAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cwIAAAAAAGd1DRyeb1b5Dt9yKi-oh_1HZmRW_iXy1wtcFwIzVZ71-KCJRhHbZLrDytZtB5QziB7BmrtJGmveeJ2teplmVESKnUQubLg9cCGT5n3RJQBm71ea45BpNVTOYgsEs6m-heUV25aYALaF2U5L6-osv8DVFJL76f8MwjPEcNd53A0Aq05IXbjVM9i5_3i-hTGJFZzTcqpljHYKU3McgyiEdjOnbOwhPPRLpKX5DeWhaUovuKEbxO-7NljqvoBXzv9O1K9EIzJS-KVlJ3yhrXOIRR2XN8QGhldB7ss_5EzMbcSBXQpqnzfZTqfyL4BRw8w4I229uw42M5iGNcIl8ICqbYf4VgXad3Sw7KuWGE0Tu7DABvk8MT6VqaBaZdkoSrv6SS8RYDMTTIHDpeahrlFdV8R-P02hg9uACQk1wWMA4ZzJBio0eqX4KcoZSyFtMJ49LCwT0ZNO4BxcxS3qU4iNjMCj9RWlqC5idO9nSYyw_9zU36lu-EarzBBa4uALKbWkvIQY0azIGGNhp5nfn4tFzZMNMOLhLF4luuM9E-9UI13_RfFi5MQYjnRGlYy4oRePgNQBXJothuJ6vcOWX8K6LeA3ZNfULj7iwrrCBO17vdb3f3yUw9pvVeyq5klqba-2GnqHfakFVZMXCFWWN3sYmXLc3AOy2CeBFZC6kIWMz1EjDAUGtPhb93BCy_rZPX9FhfSqDouz2gTUYdn72nkUDAC7X0TQwoSggndSstfSbXvIQUBlJsvpzWKIQhuXgc82LfJN1ndl8zeY5eX2JeXz8ylojkSmAjy4Zb2mhZPskbpqxIr7pSIrHIRzo73YNv-5LM8GTiImR2u0MQjh1ScaYa__2gyadZR1anUvoSkRqI78Xn5qbVyIwTpJO7peVJ9MW7ARzPD3suSl6wkKLqnh6JtqexNd2eUFCpJRjt72_LQZy0kvGDt89Y5fRytBkIO51f8t08IHifLuB-jlTSmR3Y6SkRUW4ULscesTQC_Y7ogLDjJ8AiBRUDRGM85vCTM5Pww1xG1iqMU7RGNBgSkIwZTEDfxUkt0yoFY0r5sNTkKNrpvFuJW6vj5Vc0nhiyCC-oENX-pNxbTO5SLJe6kUoa9niGgGsdrlsB5GGlkw7Ir8C-7yZNf1mKmVCZWvwjIdLcCXHXkrVn5zsT9heb33AFY_ZM2BwJ7PCcDLWDffZesdVGBQaCb9k4bI-eMINxOHP1U4PQRu4n5PAIHCexFHv2IQoJaOB7RUYuoL7Ok9sms13CtrlLhpk58oBU3GW-c1uLLcqCP8NEXobD0iIcIV1cuV3CHy7U-WqNH_f4G-5NOaV1CiyKeJIusXrX03vtAizKNkTnF1Ht5du9xWZkXVmTlI9p95xNOUq-yHVaQz7wo","systemEntity":"tcil","moduleId":"portal"}
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"1545", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 11:12:38  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"message":"User fetched successfully.","data":{"name":null,"email":"Dipali.Patil@thomascook.in","userName":"PatilDpl"},"errorCode":null,"errorDetails":null}
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 11:34:43  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 11:34:43  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 11:34:43  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : https://login.microsoftonline.com/7416dcce-e5a8-4b6c-bfc5-89683056ec15/oauth2/v2.0/authorize?client_id=87c2cd1d-ff7b-49f2-bbc1-b0999c1bcb48&response_type=code&redirect_uri=https://travelone-services.thomascook.in/authenticationserver/api/ms/callback/portal/tcil&response_mode=query&scope=openid profile email User.Read
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 11:44:13  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 11:44:13  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"1504", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"code":"1.ASsAztwWdKjlbEu_xYloMFbsFR3Nwod7__JJu8GwmZwby0gAAAArAA.BQABBAIAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cwIAAAAAAFmbLX-lgmZWnbRxgNGqAQQnwYbYL9-rbuQPDDLDkS9fG9M4rt-9qjI0MqxQs65Ijk_QRvBnuk5GIEldlDsOP63gd5BDaf3amu4GT4GWsJrp1PfJvadfonsJ-e_TZQ4vlBQX0SPC1I7ApfGGEEHpSy3BD18FaCqA6x3H7KVtI9OaEcU5dWuVvjsaEGmaZu9HQEKg04La-d4qR0_zCfaKJqaSRg_qbjzJkxzhKvpaajPsHvkDbkmUY1_vBBIamRM1d9pC-vfg_aL4N1c6YWLpDfATc2QqkRAS7XH9KDA9q5RqJdxKTfjwHGfjF1Qm6zidryuRUCmH6jyxiyBp7Bl_B5n2PNWieSPFQZjl83kL8NATlEMXv5IDuzB_HhmnjM2g-ApfTkiqc1W_lfRTw4yYSk6PwJjtVquD_V7Hzx5Y05-Bx1bVX3vCDwnB5MUpCB6hS2GwoWWc7Vxs_kP7bgR00NvziJcrfT0a6oiSdLrgZ-mqmE5lfRV9KIURNf6uV28NabrKhoAu25oRvQAjBpDfkr9RuXnbHhW6jUeTGiD536S7P46rE3qxPUg8RcHzHAh8RfPtNk8N9dD31mp6RL6j4Ip5Uj4URl0A0OXmrfSgUlddr98JTLNALh-hMaL-CnRLB5EngX9PYMF3YXBHwAUiJC0jdG4CkTf1q9iwjHmB94fL7Jkfw8hIafg0nBQR1CozSdYQthKrxzVzWG5Hwbp4eJIS3T8uRSBo6BSrZyGG75eG3pn7XdPST2yVHhK-cENfLGuqP3A2oMZBqqzwPwN-ISmUZm_YSTMWGFWUcZjHk1rXAkOLMLC6-lwuOTI89o2OQq0DtZzn1QXfh8d0QsQAmQ4fL_zk91pa657YsIzKq1UjPxQkV_hyEPgmDlopcF92G9I30HwOVuoVtWCAmFFSB7kSsJv5mJh3vPNtHk2-cJm6OyCHIpxQ201gfzrZOUYNx0_UFiPmtTzsK2sne-JbbJ2CUZXZUDRBN0zOXHOoSMhha-WOLkIWESWsUXX-nyb_S-D88AYBvI7Vsj7a6pHEb23502EATHKlczmoTt_tNL6A0ki12R7UeC6ODQLwuOZPtUqvG4Onn2R0eRZ1f85XyXY0svBLaZ1AxLyN17bWZ9OAi46ZxF2XxK245mFzISTfG0nRo44iWvOZuNvbC_TG34JUhln42ZY2SCj4KkQ-cyr7svK8Pe9b9airaXFmqEMNEI4wRo6DQCqTUGaGwWKxK_tkukPixeyfl-SzbkhkfRwGKY8YGL8KnKMSUKnxNJ1wmfO8HF89nC30HLoDsMQB-paEG9lpDqu337pdcQceP79-BZ8la_rClNnIvivJK3p2QQ","systemEntity":"tcil","moduleId":"portal"}
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"1504", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 11:44:13  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"message":"User fetched successfully.","data":{"name":null,"email":"Suraj.GaneshSherigar@thomascook.in","userName":"SherigarS"},"errorCode":null,"errorDetails":null}
+2026-11-03 12:24:39  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 12:24:39  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 12:24:39  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 12:24:39  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 12:24:39  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 12:24:39  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 12:24:39  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 12:24:39  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"138", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 12:24:39  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 12:24:39  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 12:24:39  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 12:24:39  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"companyCode":"601168","createdBy":"ShahAmi","creditLimitRequest":{"subCompanyCode":"601168"},"groupCode":"800402","systemEntity":"TCIL"}
+2026-11-03 12:24:40  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 12:24:40  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"138", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 12:24:40  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"message":"Credit limit processed successfully.","data":{"uniqueId":"2758","transactionResponse":{"authHeader":{"companyIPAddress":"172.16.200.138"},"code":"1","description":"Success","requestId":"1793688880328wrPjLx","availableCreditLimit":758843.00,"permanentAvailableCreditLimit":5000000.00,"temporaryAvailableCreditLimit":0.00}},"errorCode":null,"errorDetails":null}
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 13:26:22  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 13:26:22  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"154", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"companyCode":"600950","createdBy":"himanshu.sampat@sotc.in","creditLimitRequest":{"subCompanyCode":"400950"},"groupCode":"800001","systemEntity":"SOTC"}
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"154", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 13:26:22  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"message":"Credit limit processed successfully.","data":{"uniqueId":"2760","transactionResponse":{"authHeader":{"companyIPAddress":"180.179.117.130"},"code":"1","description":"Success","requestId":"1793692582675KHMq7Z","availableCreditLimit":4494327.00,"permanentAvailableCreditLimit":7500000.00,"temporaryAvailableCreditLimit":0.00}},"errorCode":null,"errorDetails":null}
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 15:40:43  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 15:40:43  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"387", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"from":"TravelOne<noreply@thomascook.in>","to":["sarathram.sm@thomascook.in"],"cc":null,"bcc":null,"subject":"TCIL-One Time Password (OTP) for Login | THOMASCOOK INDIA LTD","systemEntity":"TCIL","templateName":"EMAIL_OTP","createdBy":"System","filePath":null,"fileName":null,"emailValues":{"otp":"9058","emailId":"sarathram.sm@thomascook.in","fullName":"Mr Sarathram Sm","minutes":"7"}}
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"387", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 15:40:43  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"data":{"message":"Email sent successfully!"},"message":"SUCCESS","errors":null}
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 15:43:00  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 15:43:00  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"398", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"from":"TravelOne<noreply@thomascook.in>","to":["balakumar.kumar@thomascook.in"],"cc":null,"bcc":null,"subject":"TCIL-One Time Password (OTP) for Login | THOMASCOOK INDIA LTD","systemEntity":"TCIL","templateName":"EMAIL_OTP","createdBy":"System","filePath":null,"fileName":null,"emailValues":{"otp":"1639","emailId":"balakumar.kumar@thomascook.in","fullName":"Mr K Balakumar Kumar","minutes":"7"}}
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"398", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 15:43:00  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"data":{"message":"Email sent successfully!"},"message":"SUCCESS","errors":null}
+2026-11-03 15:44:07  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 15:44:07  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 15:44:07  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 15:44:07  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 15:44:07  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 15:44:07  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 15:44:07  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 15:44:07  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"398", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 15:44:07  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 15:44:07  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 15:44:07  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 15:44:07  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"from":"TravelOne<noreply@thomascook.in>","to":["Balakumar.kumar@thomascook.in"],"cc":null,"bcc":null,"subject":"TCIL-One Time Password (OTP) for Login | THOMASCOOK INDIA LTD","systemEntity":"TCIL","templateName":"EMAIL_OTP","createdBy":"System","filePath":null,"fileName":null,"emailValues":{"otp":"7735","emailId":"Balakumar.kumar@thomascook.in","fullName":"Mr K Balakumar Kumar","minutes":"7"}}
+2026-11-03 15:44:08  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 15:44:08  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"398", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 15:44:08  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"data":{"message":"Email sent successfully!"},"message":"SUCCESS","errors":null}
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 17:16:34  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:16:34  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"406", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"from":"TravelOne<noreply@thomascook.in>","to":["vinkita.malekar@thomascook.in"],"cc":null,"bcc":null,"subject":"TCIL-One Time Password (OTP) for Login | THOMASCOOK INDIA LTD","systemEntity":"TCIL","templateName":"EMAIL_OTP","createdBy":"System","filePath":null,"fileName":null,"emailValues":{"emailId":"vinkita.malekar@thomascook.in","fullName":"Ms Vinkita Jagannath Malekar","minutes":"7","otp":"1841"}}
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"406", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:16:34  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"data":{"message":"Email sent successfully!"},"message":"SUCCESS","errors":null}
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 17:17:47  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:17:47  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:17:47  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":500,"data":null,"message":"FAILED","errors":null}
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 17:18:46  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:18:46  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:18:46  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":500,"data":null,"message":"FAILED","errors":null}
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 17:19:43  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:19:43  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:19:43  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":500,"data":null,"message":"FAILED","errors":null}
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 17:19:56  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:19:56  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"138", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"companyCode":"601168","createdBy":"gopalka","creditLimitRequest":{"subCompanyCode":"601168"},"groupCode":"800402","systemEntity":"TCIL"}
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"138", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:19:56  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"message":"Credit limit processed successfully.","data":{"uniqueId":"2761","transactionResponse":{"authHeader":{"companyIPAddress":"172.16.200.138"},"code":"1","description":"Success","requestId":"1793706596678vyMch8","availableCreditLimit":735538.00,"permanentAvailableCreditLimit":5000000.00,"temporaryAvailableCreditLimit":0.00}},"errorCode":null,"errorDetails":null}
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 17:20:29  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:20:29  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:20:29  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":500,"data":null,"message":"FAILED","errors":null}
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 17:42:47  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:42:47  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:42:47  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : https://login.microsoftonline.com/7416dcce-e5a8-4b6c-bfc5-89683056ec15/oauth2/v2.0/authorize?client_id=87c2cd1d-ff7b-49f2-bbc1-b0999c1bcb48&response_type=code&redirect_uri=https://travelone-services.thomascook.in/authenticationserver/api/ms/callback/portal/tcil&response_mode=query&scope=openid profile email User.Read
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 17:42:48  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:42:48  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"1570", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"code":"1.ASsAztwWdKjlbEu_xYloMFbsFR3Nwod7__JJu8GwmZwby0joADYrAA.BQABBAIAAAADAOz_BQD0_0V2b1N0c0FydGlmYWN0cwIAAAAAAJz2Ua6TRJk6UCDF7AV3ON9Zos9tdlX-2C1u1f8_MJKRl3nKUoFJgZ3JIpdXgZEYhvnTgn44MCPAKSRTWohxsdrIFwdByU3RGQQwoCtgzYhlZvhhk0Ra6klCK1W6iYO18b6UqRd2sxO9NEaXj_kuB3Ni2vdz9aokM9WXkIT6o7eMJ2fhc1ZKrjeDGyroY26UzOqf-1c8VeEl8KWUOuoKI3Jup3-9FIGFDLu8YaV5L2vZEu7WwwPXg4lT9Qi9_EGS2XOuyjpx4mS3pHQqtixQwdAfT-otqz4Gg7xTbLHfAfY2RvfkVTDaY4Tb1omOkz9Jdz-qi2qgM3owJYODz017i68IR6c-5fXOqR8ne86bLKGvl3YZJu7ARtyb3LPtDhvBbBzpIWnq8bke-yTIKq2i1gPg5qw8JjzCaRnTaQ4a1jSdBCfZ6MFJcKOd5bFFzUagGEQ3VQJaQ4EmWQ4MGRPlEcLdt4i2ei1BCWG5J_23RWce1z24-noiqVsvqZSDJUYeDszie1x9IdHvTmAu7pdweiGdRYAVawAiya3zfup-sUTmiaooe2Eiahv8bkAhoePW-5xGs9Yt5u5BCOx549og1zJo5v-nzrw8tP_i8McGevPO5Hg39wcpnBwoWQm8hrSBRtqDiwoQMcAFKzRbjQV3UO1rrUBE52gDhiRp4GawuI38Dw2DBQvlMKvzaBU4NRpG20MCsQtvGi20U9ftq0ZQRhRs6biWTCy5iYl7BjL9cu83UXAazCT5yB73QHcbGwueklNQ22X7yiRz5f1pYSBWae6kLa1sIKdMlvmQeTRqWLokXfJAAE24Zoca34x5NHmlSZAjTggp0iY378XwxqewWucP7NpPCshs06Fs2Ev8fT3IhFxdZhh8kf2cNk8WNysyKV6Fh2o5ThhX-ateFJ8z3eAHFh7Y-Ke8FWEaEv0WXBXLozvUSCDaspxrzV5yFm52Mu5HOXaBbiOcxvUzWspzWaohLyBvziWQZXM7xl5GtgMJsT01VG71v9Nt4pg8R1g0Jf9SoobaX8qS4MOebgt6LnZByjzE0GDZPUOTloZfF--TELMWq2RTqWCgPYj-mo8kNQZJJmhBBtGdDbrCKoV0Fv6Yjb4bAkd2DKE-ZKYb4RsfgmpWtITp1BVHCYQcXAA_8QSovyR2wbgiN0rFmhOGGWw8SJWEmG65GUFBf0MMswBpj1yzDdc0au50Sxtu5ECzNdFZhDZ04BHbI8dffWMJwtqKJSwuf2lzgbhc2CFKFu2tVxMPu03LqmibI-gKQvafKmKGKtpCI8iGKX1AczxpdltotGhKiJ6hHomc8MXp4Z0rf5FyhyPW9BFq3ZODKNP6ThIcINYUGayhPy9h17PSo5lRsEqqx7suvbm7zo-T4E-VaRfWgobsHjyShXQmatDkDTZS","systemEntity":"tcil","moduleId":"portal"}
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"1570", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:42:48  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"message":"User fetched successfully.","data":{"name":null,"email":"Bhavani.Aiyer@thomascook.in","userName":"AiyerB"},"errorCode":null,"errorDetails":null}
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 17:46:14  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:46:14  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:46:14  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":500,"data":null,"message":"FAILED","errors":null}
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 17:58:06  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:58:06  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"137", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"companyCode":"601168","createdBy":"AiyerB","creditLimitRequest":{"subCompanyCode":"601168"},"groupCode":"800402","systemEntity":"TCIL"}
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"137", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 17:58:06  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"message":"Credit limit processed successfully.","data":{"uniqueId":"2762","transactionResponse":{"authHeader":{"companyIPAddress":"172.16.200.138"},"code":"1","description":"Success","requestId":"1793708886865mecaJq","availableCreditLimit":735538.00,"permanentAvailableCreditLimit":5000000.00,"temporaryAvailableCreditLimit":0.00}},"errorCode":null,"errorDetails":null}
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 18:00:23  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:00:23  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:00:23  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":500,"data":null,"message":"FAILED","errors":null}
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 18:01:18  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:01:18  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:01:18  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : https://login.microsoftonline.com/7416dcce-e5a8-4b6c-bfc5-89683056ec15/oauth2/v2.0/authorize?client_id=87c2cd1d-ff7b-49f2-bbc1-b0999c1bcb48&response_type=code&redirect_uri=https://travelone-services.thomascook.in/authenticationserver/api/ms/callback/portal/tcil&response_mode=query&scope=openid profile email User.Read
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 18:01:24  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:01:24  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:01:24  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : https://login.microsoftonline.com/7416dcce-e5a8-4b6c-bfc5-89683056ec15/oauth2/v2.0/authorize?client_id=87c2cd1d-ff7b-49f2-bbc1-b0999c1bcb48&response_type=code&redirect_uri=https://travelone-services.thomascook.in/authenticationserver/api/ms/callback/portal/tcil&response_mode=query&scope=openid profile email User.Read
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 18:01:46  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:01:46  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:01:46  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":500,"data":null,"message":"FAILED","errors":null}
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 18:05:06  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:05:06  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"390", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"from":"TravelOne<noreply@thomascook.in>","to":["jasneet.madan@thomascook.in"],"cc":null,"bcc":null,"subject":"TCIL-One Time Password (OTP) for Login | THOMASCOOK INDIA LTD","systemEntity":"TCIL","templateName":"EMAIL_OTP","createdBy":"System","filePath":null,"fileName":null,"emailValues":{"emailId":"jasneet.madan@thomascook.in","fullName":"Ms Jasneet Madan","minutes":"7","otp":"0429"}}
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"390", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:05:06  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"data":{"message":"Email sent successfully!"},"message":"SUCCESS","errors":null}
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 18:05:28  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:05:28  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:05:28  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":500,"data":null,"message":"FAILED","errors":null}
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 18:14:30  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:14:30  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[entity:"TCIL", module:"Portal", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:14:30  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : https://login.microsoftonline.com/7416dcce-e5a8-4b6c-bfc5-89683056ec15/oauth2/v2.0/authorize?client_id=87c2cd1d-ff7b-49f2-bbc1-b0999c1bcb48&response_type=code&redirect_uri=https://travelone-services.thomascook.in/authenticationserver/api/ms/callback/portal/tcil&response_mode=query&scope=openid profile email User.Read
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 18:14:58  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:14:58  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 18:14:58  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":500,"data":null,"message":"FAILED","errors":null}
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 19:53:59  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 19:53:59  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.177.192
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"401", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : {"from":"TravelOne<noreply@thomascook.in>","to":["swapnil.sawant@thomascook.in"],"cc":null,"bcc":null,"subject":"TCIL-One Time Password (OTP) for Login | THOMASCOOK INDIA LTD","systemEntity":"TCIL","templateName":"EMAIL_OTP","createdBy":"System","filePath":null,"fileName":null,"emailValues":{"emailId":"swapnil.sawant@thomascook.in","fullName":"Mr Swapnil Prakash Sawant","minutes":"7","otp":"1407"}}
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Content-Type:"application/json", secretKey:"+LrdDfqppOnZowE7rrGpt/DW634WbV6Q8usZF80FaLFobNIgSAmYuD0+AI7oR9nn", Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", Content-Length:"401", user-ip:"10.245.177.192", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 19:53:59  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":200,"data":{"message":"Email sent successfully!"},"message":"SUCCESS","errors":null}
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:26 Inside Crux Response Audit filter
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.AuditResponseLogFilter:filter:27 Crux Status code Value from audit response log 200 OK
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.CustomRequestFilter:filter:27 Inside Crux Custom Request Filter
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.CustomRequestFilter:filter:31 HEADER_X_FORWARDED_FOR :null
+2026-11-03 19:56:16  INFO com.crux.gateway.utils.Utility:getDeviceType:27 Operating System======>UnKnown, More-Info: Java/17.0.10
+2026-11-03 19:56:16  INFO com.crux.gateway.utils.Utility:getBrowserVersion:64 Browser Name==========>UnKnown, More-Info: Java/17.0.10
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.CustomRequestFilter:filter:43 IP :- 10.245.199.0
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.CustomRequestFilter:filter:49 Inside Crux Custom Request Filter header value [Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.AuditRequestLogFilter:filter:27 Inside Crux Request Audit Filter
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:20 Inside crux request body rewrite called
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:22 Request header IP : null
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.RequestBodyRewrite:apply:23 Request : null : 
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:21 Status code Value from response body rewrite 200 OK
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:22 Response headers :[Accept:"*/*", User-Agent:"Java/17.0.10", Host:"cruxapigateway.dmz:7180", Connection:"keep-alive", user-ip:"10.245.199.0", device-type:"UnKnown, More-Info: Java/17.0.10", browser-version:"UnKnown, More-Info: Java/17.0.10"]
+2026-11-03 19:56:16  INFO com.crux.gateway.filter.ResponseBodyRewrite:apply:32 Response : null : {"status":500,"data":null,"message":"FAILED","errors":null}

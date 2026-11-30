@@ -1,0 +1,53 @@
+====================================================================================================
+service    : API-Gateway
+traceId    : fc545bd7-16db-4790-b5f6-675223d6ead5
+uniqueKey  : ba5039ac-988b-4df4-b293-5bbc94b859f0
+endpoint   : POST /api/flight/search
+request    : systemName=Astra2.0  travelType=INT  credentialType=LIVE  sectors=BOM-CMB
+received   : 2026-10-15 15:41:38.466
+----------------------------------------------------------------------------------------------------
+time             t+ms  step+ms  event
+15:41:38.466        0        0  RECEIVED
+15:41:38.470        4        4  TOKEN_FETCHED
+15:41:38.522       56       52  CALL DONE /v1/fetchVendorDetails      51 ms  success 200  (sent 15:41:38.471)  http://apigateway.mz:7180/adminaggregator/aggregator/v1/fetchVendorDetails
+15:41:38.523       57        1  VENDOR_LIST_FETCHED            vendors=1AN,IX,QP,6E,9I,1A
+15:41:38.546       80       23  CALL DONE /v1/fetchTravelPolicyRules      22 ms  success 200  (sent 15:41:38.524)  http://apigateway.mz:7180/adminaggregator/aggregator/v1/fetchTravelPolicyRules
+15:41:38.547       81        1  POLICY_LIST_FETCHED            policies=0
+15:41:38.547       81        0  PROVIDER_CALL_START            vendor=6E  supplierCode=6E  url=http://navitairesoapnodeappservice:5001/api/flight/search
+15:41:39.568     1102     1021  CALL DONE /flight/search          1021 ms  success 200  (sent 15:41:38.547)  http://navitairesoapnodeappservice:5001/api/flight/search
+15:41:39.568     1102        0  PROVIDER_CALL_END              vendor=6E  success=true  httpStatus=200  itineraries=84
+15:41:39.568     1102        0  PROVIDER_RESPONSES_RECEIVED    providersCalled=1  providersSucceeded=1
+15:41:39.594     1128       26  CALL DONE /v1/fetchFareRules        26 ms  success 200  (sent 15:41:39.568)  http://apigateway.mz:7180/adminaggregator/aggregator/v1/fetchFareRules
+15:41:39.594     1128        0  AIR_PENALTIES_FETCHED          penalties=9
+15:41:39.598     1132        4  RESPONSES_MERGED
+15:41:39.603     1137        5  CALL DONE /flights:computeFlightEmissions";/?key=AIzaSyAL3t_Qz5DnUvqy-mq2Mek-kDLgkScc6yo       2 ms  error  (sent 15:41:39.601)  "https://travelimpactmodel.googleapis.com/v1/flights:computeFlightEmissions";/?key=AIzaSyAL3t_Qz5DnUvqy-mq2Mek-kDLgkScc6yo
+15:41:39.617     1151       14  RESPONSE_READY                 journeys=1  itineraries=84
+15:41:39.628     1162       11  RESPONDED http 200
+
+================================================================================
+                                 SEARCH SUMMARY                                 
+================================================================================
+
+  Metric                                                        Time
+  ------------------------------------------------------------------
+  Request received                                      15:41:38.466
+  Final response                                        15:41:39.628
+  ------------------------------------------------------------------
+  Total API time                                           1.162 sec
+  Downstream waiting                                       1.122 sec
+  API's own processing                                         40 ms
+  ------------------------------------------------------------------
+  Providers called                                                 1
+  Providers successful                                             1
+  Final itineraries                                               84
+
+================================================================================
+                           VENDOR-WISE RESPONSE TIME                            
+================================================================================
+
+  Vendor   Supplier               Response Time    Status    Itineraries
+  ------------------------------------------------------------------------
+  6E       6E                         1.021 sec    OK   200           84
+  ------------------------------------------------------------------------
+
+================================================================================

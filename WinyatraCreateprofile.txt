@@ -1,0 +1,48 @@
+Endpoint - http://flightapi.digitravel.co.in/Services/api/Invoicing/WinyatraCreateAgentProfile
+
+<--request-->
+
+
+{
+  "Authentication": {
+    "CompanyId": "2",
+    "CredentialId": 2,
+    "CredentialPassword": 2,
+    "CredentialType": "TEST",
+    "SalesChannel": "",
+    "TraceId": ""
+  },
+  "client_Name": "ANJU AMAR TIWARI",
+  "address1": "3/3, COLABA CHAMBERS",
+  "address2": "JL9HB4",
+  "address3": "",
+  "pin": "110045",
+  "countryID": "",
+  "email1": "S678r9@gmairl.com",
+  "email2": "",
+  "mobileNo": "45897562537",
+  "paxGender": "",
+  "nationality": "",
+  "creditLimit": "",
+  "defaultCurrency": "",
+  "GST_No": "112",
+  "employee_Id": "nIT",
+  "passPort_No": "",
+  "contact_Person": "",
+  "pan_No": "AIR",
+  "city": "DEL",
+  "state": "DEL",
+  "zip": "110045",
+  "gstStateCode": "07",
+  "clientIbeId": "CHOTACHETA"
+}
+
+
+<--response-->
+
+{
+    "AccountNo": "26A032",
+    "AccountName": "",
+    "Status": "success",
+    "Message": "Party added successfully."
+}
